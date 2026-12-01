@@ -1,0 +1,14 @@
+# Sensitive database credentials
+config/db.php
+
+# User-uploaded images and payment receipts
+assets/uploads/cattle/*
+assets/uploads/receipts/*
+!assets/uploads/cattle/.gitkeep
+!assets/uploads/receipts/.gitkeep
+
+# OS and IDE system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
