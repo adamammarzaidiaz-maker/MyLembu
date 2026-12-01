@@ -25,9 +25,4 @@
 
 ---
 
-## 🚀 Local Setup Instructions (XAMPP)
-1. Clone this repository into `C:\xampp\htdocs\mylembu`.
-2. Start **Apache** and **MySQL** in the XAMPP Control Panel.
-3. Open `http://localhost/phpmyadmin`, create a database named `mylembu_db`, and import `database/mylembu_db.sql`.
-4. Duplicate `config/db.example.php`, rename it to `config/db.php`, and configure your database credentials (`localhost`, `mylembu_db`, `root`, `""`).
-5. Access the system at `http://localhost/mylembu`.
+
