@@ -1,5 +1,5 @@
 <?php
-require_once 'config/db.php';
+require_once 'config/db.php'; 
 
 if (isset($_SESSION['user_id'])) {
     if ($_SESSION['role'] === 'Admin') header("Location: admin_users.php");
